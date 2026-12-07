@@ -5,7 +5,27 @@
     <link>https://uk.beequation.com/blog/</link>
     <description>Новини, математичні ідеї та нові посібники Beequation.</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://uk.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Склад чисел до 10 і 20: картки для друку з відповідями</title>
+      <link>https://uk.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html?utm_source=rss</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Дванадцять карток на склад числа й додавання в межах 10 та 20. Два аркуші А4 для вирізання, окремі відповіді та пояснення з лічильним матеріалом.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://uk.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Як швидше рахувати в умі: прийоми та практика для дорослих</title>
+      <link>https://uk.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Усний рахунок для дорослих: додавання через десяток, округлення, множення та приклади з гривнями. Десять вправ із відповідями й розбором помилок.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://uk.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
